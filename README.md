@@ -3,7 +3,7 @@
 Code from my M.Sc. Physics work at NIT Silchar on the long-term behaviour of compact X-ray sources, using archival Chandra observations.
 
 ## Files
-- `lightcurve1.ipynb`: light curve analysis and plotting
+- `chandra_lightcurve.ipynb`: light curve analysis and plotting
 
 ## Tools
 Python, Jupyter, CIAO, XSPEC
